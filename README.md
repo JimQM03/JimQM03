@@ -43,8 +43,8 @@ I am a **Software Engineering student (5th Semester)** at Universidad de Cundina
 
 ###  GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=JimQM03&show_icons=true&theme=vue" height="150" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JimQM03&layout=compact&theme=vue" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JimQM03&theme=vue" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JimQM03&theme=vue" height="150" />
 </p>
 
 ---
