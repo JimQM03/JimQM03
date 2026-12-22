@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/JimQM03/CVpersonal/master/img/LogoEmpresa.jpg" alt="Zylos Knode Banner" width="100%">
+  <img src="https://jimqm03.github.io/CVpersonal/img/LogoEmpresa.jpg" alt="Zylos Knode Banner" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Jim Alejandro Quiñones!</h1>
